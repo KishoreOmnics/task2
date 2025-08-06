@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="styles.css" rel="stylesheet">
+    <title>E-Commerce</title>
+</head>
+<body>
+     <header class="head-items">
+        <!--For logo-->
+        <div class="logo">
+         <a href="index.html">
+            <img src="./Images/logo.png" alt="Logo">
+         </a>
+        </div>
+
+        <!--for nav links on header-->
+        
+        <div>
+            <ul class="nav-items">
+                <a href="./index.html"><li>Home</li></a>
+                <a href="#footer-id"><li>Contact</li></a>
+                <a href="#about-us"><li>About Us </li></a>
+               
+                <li>
+
+                     <select name="cars" id="cars" class="head-select" onchange="location.href=this.value">
+                       
+    <option  value="#Trending-section">Categories</option>
+                     <option value="#desks">Desks</option>
+                     <option value="#chairs">Chairs</option>
+                     <option value="#beds">Beds</option>
+                     <option value="#ACs">AC</option>
+                    </select>
+            </li>
+           
+                </a><li><input type="text" placeholder="Search."></li>
+            </ul>
+
+        </div>
+    </header>
+    <div class="banner">
+        <img src="./Images/banner-2.jpg">
+    </div>
+    <div class="cat-header">
+            <h2> Trending Categories</h2>
+      </div> 
+
+        <li>
+
+
+            </li>
+
+    <main class="container">
+
+        <div class="Caption">
+            
+            <div class="name-heading">
+              <h2>Product in <span>Sale</span></h2>
+            </div>
+
+            <div class="Icons">
+                 
+                <div class="flex-icong uni-btn"> 
+                    <div>
+                    <a href="index.html">
+                    <img src="./Images/flex-img.png" title="View In Flex-List">
+                  
+                  </div>
+                  <div class="flex-viewg-para"><p>Flex-View</p>
+                  </div>
+                  </a>
+                  </div>
+
+                <div class="grid-icong uni-btn">
+                    <div>
+                    <a href="grid.html">
+                    <img src="./Images/grid-img.png"  title="View in Grid-Layout"></div>
+                    <div><p>Grid-View</p></div>
+                  </a>
+                    </div>
+            </div>
+           
+        </div>
+        <!-- <div class="line">
+            
+           </div> -->
+
+        <div class="cards-containerg">
+            
+            <div class="card-f">
+                <div class="img1">
+                    <img src="./Images/desk.jpg" alt="Chair">
+                </div>
+                <div class="info1">
+                    <ul>
+                        <li>Comfort and Pefect</li>
+                        <li>Pay and Use</li>
+                        <li>Cheap and Best</li>
+                        <a href="#desks"><Button class="know-flex">Know More</Button></a>
+                    </ul>
+                </div>
+            </div>
+
+             <div class="card-f">
+                <div class="img2">
+                    <img src="./Images/chair.png" alt="Desk">
+                </div>
+                <div class="info2"> <ul>
+                        <li>Comfort and Pefect</li>
+                        <li>Pay and Use</li>
+                        <li>Cheap and Best</li><a href="#chairs">
+                        <Button class="know-flex">Know More</Button></a>
+                    </ul>
+                </div>
+            </div>
+
+             <div class="card-f">
+                <div class="img3">
+                    <img src="./Images/bed.png" alt="bed">
+                </div>
+                <div class="info3">
+                     <ul>
+                        <li>Comfort and Pefect</li>
+                        <li>Pay and Use</li>
+                        <li>Cheap and Best</li>
+                        <a href="#beds">
+                            <Button class="know-flex">Know More</Button>
+                        </a>
+                    </ul>
+                </div>
+            </div>
+
+             <div class="card-f">
+                <div class="img4">
+                    <img src="./Images/hanging.png" alt="blub">
+                </div>
+                <div class="info4">
+                     <ul>
+                        <li>Comfort and Pefect</li>
+                        <li>Pay and Use</li>
+                        <li>Cheap and Best</li><a href="#lamps">
+                        <Button class="know-flex">Know More</Button></a>
+                    </ul>
+                </div>
+            </div>
+
+             <div class="card-f">
+                <div class="img5">
+                    <img src="./Images/Ac.jpg" alt="lamp">
+                </div>
+                <div class="info5"> <ul>
+                        <li>Comfort and Pefect</li>
+                        <li>Pay and Use</li>
+                        <li>Cheap and Best</li><a href="#ACs">
+                        <Button class="know-flex">Know More</Button></a>
+                    </ul></div>
+            </div>
+           
+        </div>
+    </main>
+     <section class="item-info">
+     <!--Trending section-->
+
+      <div id="watches-info">
+         <h2>Our Trending Categories</h2>
+         <div class="trending-display" id="Trending-section">
+        <div class="watch">
+           
+            <img src="./Images/smart-watch.png" class="watch"/>
+            <div class="prod-details">
+                <!-- <div class="item-btns"> -->
+                    <!-- <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div> -->
+
+                    <!-- <div class="buy-btn trend-btn">
+                        <button>Explore More</button>
+                    </div> -->
+                <!-- </div> -->
+
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>Affordable Prices</strong></p>
+                </div>
+            </div>
+            <p>Smartwatch is one of the acknowledged smart wearables.  <strong>Isn't It.?</strong></p>
+            <ul class="specifications">
+                
+         <li>Time,Date,Mobile</li>
+        <li><strong>Heart Rate,Stress Levels</strong></li>
+         
+         <li>Style	Modern</li>
+         <li>Many Models</li>
+         <li>Special Feature <strong> Foldable, heavy duty, Adjustable</strong></li>
+
+            </ul>
+        </div>
+          <div class="watch">
+           
+             <img src="./Images/gaming.png" class="watch"/>
+            <div class="prod-details">
+                <!-- <div class="item-btns"> -->
+                    <!-- <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div> -->
+
+                    <!-- <div class="buy-btn trend-btn">
+                        <button>Explore More</button>
+                    </div>
+                </div> -->
+
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>Affordable Prices</strong></p>
+                </div>
+            </div>
+            <p>Fun and Games in customizable way is real FUN<br><strong>Isn't It.?</strong></p>
+            <ul class="specifications">
+                
+         <li>Toys</li>
+        <li><strong>Emulators</strong></li>
+         
+         <li>Style	Modern</li>
+         <li>Many Models</li>
+         <li>Special Feature <strong> Foldable,Warrantly, Adjustable</strong></li>
+
+            </ul>
+        </div>
+
+         <div class="watch">
+           
+            <img src="./Images/fashion.png" class="watch"/>
+            <div class="prod-details">
+                <!-- <div class="item-btns"> -->
+                    <!-- <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div> -->
+
+                    <!-- <div class="buy-btn trend-btn">
+                        <button>Explore More</button>
+                    </div>
+                </div> -->
+
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>Affordable Prices</strong></p>
+                </div>
+            </div>
+            <p>Trending and customizable Fashion at Finger Tips<br><strong>Isn't It.?</strong></p>
+            <ul class="specifications">
+                
+         <li>All Ages</li>
+        <li><strong>Premium Quality</strong></li>
+         
+         <li>Style	Modern</li>
+         <li>Many Models</li>
+         <li>Special Feature <strong> Foldable,Warrantly, Adjustable</strong></li>
+
+            </ul>
+        </div>
+
+        </div>
+    </div>
+    </div>
+
+<!--Second copy-->
+    <div id="watches-info">
+         <h2>Tables And Desks</h2>
+         <div class="TablesAndDesks" id="desks">
+        <div class="watch">
+           
+            <img src="./Images/desk.jpg" class="watch"/>
+            <div class="prod-details">
+                <!-- <div class="item-btns">
+                    <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="buy-btn">
+                        <button>Buy Now</button>
+                    </div>
+                </div> -->
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>1200/- INR</strong></p>
+                </div>
+            </div>
+            <p>Table Study Table for Students/Adults,  Engineered Wood Desks (Brown) <strong>(Do-It-Yourself)</strong></p>
+            <ul class="specifications">
+                
+         <li>Brand	KVS Furniture</li>
+        <li>Product Dimensions<strong>32D x 76W x 76H Centimeters</strong></li>
+         <li>Colour	<strong>Brown</strong></li>
+         <li>Style	Modern</li>
+         <li>Base Material	Engineered Wood</li>
+         <li>Special Feature <strong> Foldable, heavy duty, Adjustable</strong></li>
+
+            </ul>
+        </div>
+          <div class="watch">
+           
+            <img src="./Images/table-3.jpg" class="watch"/>
+
+             <div class="prod-details">
+                <!-- <div class="item-btns">
+                    <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="buy-btn">
+                        <button>Buy Now</button>
+                    </div>
+                </div> -->
+
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>1400/- INR</strong></p>
+                </div>
+                
+            </div>
+            <p>Table Study Table for Students/Adults, Engineered Wood Desks with 2 Open Shelves (Brown) <strong>(Do-It-Yourself)</strong></p>
+             <ul class="specifications">
+                
+         <li>Brand	KVS Furniture</li>
+        <li>Product Dimensions<strong>32D x 76W x 76H Centimeters</strong></li>
+         <li>Colour	<strong>Brown</strong></li>
+         <li>Style	Modern</li>
+         <li>Base Material	Engineered Wood</li>
+         <li>Special Feature <strong> Foldable, heavy duty, Adjustable</strong></li>
+
+            </ul>
+        </div>
+
+         <div class="watch">
+           
+            <img src="./Images/table-4.jpg" class="watch"/>
+             <div class="prod-details">
+                <!-- <div class="item-btns">
+                    <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="buy-btn">
+                        <button>Buy Now</button>
+                    </div>
+                </div> -->
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>1000/- INR</strong></p>
+                </div>
+            </div>
+            <p>Table Study Table for Students/Adults, Engineered Wood Desks with 2 Open Shelves (Brown) <strong>(Do-It-Yourself)</strong></p>
+             <ul class="specifications">
+                
+         <li>Brand	KVS Furniture</li>
+        <li>Product Dimensions<strong>32D x 76W x 76H Centimeters</strong></li>
+         <li>Colour	<strong>Brown</strong></li>
+         <li>Style	Modern</li>
+         <li>Base Material	Engineered Wood</li>
+         <li>Special Feature <strong> Foldable, heavy duty, Adjustable</strong></li>
+
+            </ul>
+        </div>
+
+        </div>
+    </div>
+
+    <!--third copy-->
+    <div id="watches-info">
+         <h2>Chairs and Couches</h2>
+         <div class="ChairsAndCouches" id="chairs">
+        <div class="watch">
+           
+            <img src="./Images/chair.jpg" class="watch"/>
+            <div class="prod-details">
+                <!-- <div class="item-btns">
+                    <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="buy-btn">
+                        <button>Buy Now</button>
+                    </div>
+                </div> -->
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>12,000/- INR</strong></p>
+                </div>
+            </div>
+            <p>Sophisticated, Elegant, Durable & Comfortable Single Seater Sofa and  One Seater<strong> </strong></p>
+             <ul class="specifications">
+                
+         <li>
+Brand	CRAFTCITY</li>
+        <li>Seat Depth	86.4 Centimeters<strong>Assembly Required	No</strong></li>
+         <li>Item Weight	36 Kilograms<strong>8 Inches</strong></li>
+         <li>Seat Height	18 Inches</li>
+         <li>Base Material	Engineered Wood</li>
+         <li>Special Feature <strong> Foldable, heavy duty, Adjustable</strong></li>
+
+            </ul>
+        </div>
+          <div class="watch">
+           
+            <img src="./Images/chair-2.jpg" class="watch"/>
+
+             <div class="prod-details">
+                <!-- <div class="item-btns">
+                    <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="buy-btn">
+                        <button>Buy Now</button>
+                    </div>
+                </div> -->
+
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>11,000/- INR</strong></p>
+                </div>
+                
+            </div>
+             <p>Sophisticated, Elegant, Durable & Comfortable Single Seater Sofa for Living Room  Seater<strong> </strong></p>
+             <ul class="specifications">
+                
+         <li>
+Brand	CRAFTCITY</li>
+        <li>Seat Depth	86.4 Centimeters<strong>Assembly Required	No</strong></li>
+         <li>Item Weight	36 Kilograms<strong>8 Inches</strong></li>
+         <li>Seat Height	18 Inches</li>
+         <li>Base Material	Engineered Wood</li>
+         <li>Special Feature <strong> Foldable, heavy duty, Adjustable</strong></li>
+
+            </ul>
+        </div>
+
+         <div class="watch">
+           
+            <img src="./Images/chair-3.jpg" class="watch"/>
+             <div class="prod-details">
+                <div class="item-btns">
+                    <!-- <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="buy-btn">
+                        <button>Buy Now</button>
+                    </div> -->
+                </div>
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>10,000/- INR</strong></p>
+                </div>
+            </div>
+           <p>Sophisticated, Elegant, Durable & Comfortable Single Seater Sofa for Living RoomSeater<strong></strong></p>
+             <ul class="specifications">
+                
+         <li>
+Brand	CRAFTCITY</li>
+        <li>Seat Depth	86.4 Centimeters<strong>Assembly Required	No</strong></li>
+         <li>Item Weight	36 Kilograms<strong>8 Inches</strong></li>
+         <li>Seat Height	18 Inches</li>
+         <li>Base Material	Engineered Wood</li>
+         <li>Special Feature <strong> Foldable, heavy duty, Adjustable</strong></li>
+
+            </ul>
+        </div>
+
+        </div>
+    </div>
+
+    <!--Fourth Copy-->
+    <div id="watches-info">
+         <h2>Beds and couches</h2>
+         <div class="BedsAndCouches" id="beds">
+        <div class="watch">
+           
+            <img src="./Images/bed.png" class="watch"/>
+            <div class="prod-details">
+                <div class="rating">
+                    <div class="item-btns">
+                    <!-- <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="buy-btn">
+                        <button>Buy Now</button>
+                    </div> -->
+                </div>
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>1200/- INR</strong></p>
+                </div>
+            </div>
+            <p>Modern Wooden Bed for Bedroom, Durable & Stylish Design (Ebony Black)</p>
+            
+              <ul class="specifications">
+                
+         <li>
+Brand	CRAFTCITY</li>
+        <li>Seat Depth	86.4 Centimeters<strong>Assembly Required	No</strong></li>
+         <li>Item Weight	36 Kilograms<strong>8 Inches</strong></li>
+         <li>Seat Height	18 Inches</li>
+         <li>Base Material	Engineered Wood</li>
+         <li>Special Feature <strong> Foldable, heavy duty, Adjustable</strong></li>
+
+            </ul>
+        </div>
+          <div class="watch">
+           <a href="./Images/bed-2.jpg">
+            <img src="./Images/bed-2.jpg" class="watch"/></a>
+
+             <div class="prod-details">
+                <div class="item-btns">
+                    <!-- <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="buy-btn">
+                        <button>Buy Now</button>
+                    </div> -->
+                </div>
+
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>14,000/- INR</strong></p>
+                </div>
+                
+            </div>
+             <p>Modern Wooden Bed for Bedroom, Durable & Stylish Design (Ebony Black)</p>
+               <ul class="specifications">
+                
+         <li>
+Brand	CRAFTCITY</li>
+        <li>Seat Depth	86.4 Centimeters<strong>Assembly Required	No</strong></li>
+         <li>Item Weight	36 Kilograms<strong>8 Inches</strong></li>
+         <li>Seat Height	18 Inches</li>
+         <li>Base Material	Engineered Wood</li>
+         <li>Special Feature <strong> Foldable, heavy duty, Adjustable</strong></li>
+
+            </ul>
+        </div>
+
+         <div class="watch">
+           
+            <img src="./Images/bed-3.jpg" class="watch"/>
+             <div class="prod-details">
+                <div class="item-btns">
+                    <!-- <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="buy-btn">
+                        <button>Buy Now</button>
+                    </div> -->
+                </div>
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>10,000/- INR</strong></p>
+                </div>
+            </div>
+             <p>Modern Wooden Bed for Bedroom, Durable & Stylish Design (Ebony Black)</p>
+               <ul class="specifications">
+                
+         <li>
+Brand	CRAFTCITY</li>
+        <li>Seat Depth	86.4 Centimeters<strong>Assembly Required	No</strong></li>
+         <li>Item Weight	36 Kilograms<strong>8 Inches</strong></li>
+         <li>Seat Height	18 Inches</li>
+         <li>Base Material	Engineered Wood</li>
+         <li>Special Feature <strong> Foldable, heavy duty, Adjustable</strong></li>
+
+            </ul>
+        </div>
+
+        </div>
+    </div>
+
+    <!--Fifth section-->
+    <div id="watches-info">
+         <h2>Lights and Lamps</h2>
+         <div class="LightsAndLamps" id="lamps">
+        <div class="watch">
+           
+            <img src="./Images/lamp.jpg" class="watch"/>
+            <div class="prod-details">
+                <!-- <div class="item-btns">
+                    <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="buy-btn">
+                        <button>Buy Now</button>
+                    </div>
+                </div> -->
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>15,000/- INR</strong></p>
+                </div>
+            </div>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro aut nobis consectetur quaerat quae odio blanditiis sed voluptatum esse natus.</p>
+        </div>
+          <div class="watch">
+           
+            <img src="./Images/lamp-2.jpg" class="watch"/>
+
+             <div class="prod-details">
+                <!-- <div class="item-btns">
+                    <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="buy-btn">
+                        <button>Buy Now</button>
+                    </div>
+                </div> -->
+
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>1100/- INR</strong></p>
+                </div>
+                
+            </div>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro aut nobis consectetur quaerat quae odio blanditiis sed voluptatum esse natus.</p>
+        </div>
+
+           <div class="watch">
+           
+            <img src="./Images/lamp-2.jpg" class="watch"/>
+
+             <div class="prod-details">
+                <!-- <div class="item-btns">
+                    <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="buy-btn">
+                        <button>Buy Now</button>
+                    </div>
+                </div> -->
+
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>1100/- INR</strong></p>
+                </div>
+                
+            </div>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro aut nobis consectetur quaerat quae odio blanditiis sed voluptatum esse natus.</p>
+        </div>
+
+
+        </div>
+    </div>
+<!--sixth Section-->
+     <div id="watches-info">
+         <h2>Air Conditioners</h2>
+         <div class="AirConditioners" id="ACs">
+        <div class="watch">
+           
+            <img src="./Images/Ac.jpg" class="watch"/>
+            <div class="prod-details">
+                <div class="item-btns">
+                    <!-- <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="buy-btn">
+                        <button>Buy Now</button>
+                    </div> -->
+                </div>
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>39,000/- INR</strong></p>
+                </div>
+            </div>
+             <p>1.5 Ton Class 3 Star, 4-Way Swing, ice Clean, Xpandable+, Inverter Split AC (100% Copper, Dust Filter, 3400SXL RAS.D318PCCIBS, White)</p>
+               <ul class="specifications">
+                <li>Brand	Hitachi</li>
+                 <li><strong>Cooling	17060 British Thermal Units</strong></li>
+                 <li>36 Kilograms<strong>8 Inches</strong></li>
+                  <li>Long air throw, ice Clean powered </li>
+                 <li>Base Material	Engineered Wood</li>
+                <li>Special Feature <strong>Cleanable,No heating issues</strong></li>
+
+            </ul>
+        </div>
+          <div class="watch">
+           
+            <img src="./Images/Ac-2.jpg" class="watch"/>
+
+             <div class="prod-details">
+                <div class="item-btns">
+                    <!-- <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="buy-btn">
+                        <button>Buy Now</button>
+                    </div> -->
+                </div>
+
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>40,000/- INR</strong></p>
+                </div>
+                
+            </div>
+             <p>1.5 Ton Class 3 Star, 4-Way Swing, ice Clean, Xpandable+, Inverter Split AC (100% Copper, Dust Filter, 3400SXL RAS.D318PCCIBS, White)</p>
+               <ul class="specifications">
+                <li>Brand	Hitachi</li>
+                 <li><strong>Cooling	17060 British Thermal Units</strong></li>
+                 <li>36 Kilograms<strong>8 Inches</strong></li>
+                  <li>Long air throw, ice Clean powered </li>
+                 <li>Base Material	Engineered Wood</li>
+                <li>Special Feature <strong>Cleanable,No heating issues</strong></li>
+
+            </ul>
+        </div>
+
+         <div class="watch">
+           
+            <img src="./Images/Ac-3.jpg" class="watch"/>
+             <div class="prod-details">
+
+                <div class="item-btns">
+                    <!-- <div class="cart-btn">
+                        <button>Add to Cart</button>
+                    </div>
+                    <div class="buy-btn">
+                        <button>Buy Now</button>
+                    </div> -->
+                </div>
+
+                <div class="rating">
+                    <p  id="rating"></p>
+                </div>
+                <div class="cost">
+                    <p id="cost"><strong>50,000/- INR</strong></p>
+                </div>
+            </div>
+             <p>1.5 Ton Class 3 Star, 4-Way Swing, ice Clean, Xpandable+, Inverter Split AC (100% Copper, Dust Filter, 3400SXL RAS.D318PCCIBS, White)</p>
+               <ul class="specifications">
+                <li>Brand	Hitachi</li>
+                 <li><strong>Cooling	17060 British Thermal Units</strong></li>
+                 <li>36 Kilograms<strong>8 Inches</strong></li>
+                  <li>Long air throw, ice Clean powered </li>
+                 <li>Base Material	Engineered Wood</li>
+                <li>Special Feature <strong>Cleanable,No heating issues</strong></li>
+
+            </ul>
+        </div>
+
+        </div>
+    </div>
+        <!--About Us-->
+        <div class="about-us" id="about-us">
+             <div class="abtus">
+                
+               <img src="./Images/about-us.png" class="about-info"/>
+               <!-- <h3>Know About Us</h3> -->
+               <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fuga odio aperiam, provident suscipit fugit corporis culpa dolor minima, sint nam eaque, facere commodi ipsa. Atque dolorem neque accusantium similique odio aliquid repellat eaque quos, impedit ipsam dignissimos? Voluptatum nostrum, fugit ipsum optio iusto expedita, dolorum suscipit ex repellendus magni nobis alias ut illum, ad quod eius mollitia ullam? Asperiores illum reprehenderit quod sed omnis dolores voluptatem incidunt minima in a nam deleniti aliquid cupiditate recusandae cumque voluptatibus ratione nobis, distinctio molestias sint aperiam culpa veritatis dignissimos blanditiis! Voluptate quis rerum quo obcaecati dicta, porro alias eaque sed iusto? Facilis, possimus?.</p>
+           </div>
+        </div>
+        
+    </section>
+
+    <!--Footer Section with form-->
+    <footer class="footer-form">
+        
+
+    <div class="form-items">
+              <h2>Your Opinion Matters:</h2>
+
+    <form action="./submitted.html" method="get" >
+        <label for="Fname"></label>
+                <input id="Fname" type="text"  placeholder="Enter First Name"><br><br>
+         <label for="Lname"></label>
+                <input id="Lname" type="text"  placeholder="Enter Last Name"><br><br>
+                 <label for="Fback"></label>
+                <input id="Fback" type="text"  placeholder="Give Feddback"><br>
+                <button value="submit" class="btn uni-btn">Submit</button>
+        </form>
+    </div>
+
+    <div class="contact">
+        <h2>Contact Us for more info at:</h2>
+        <h3>omnics@gmail.in</h3>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Deserunt, nemo.</p>
+     </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
